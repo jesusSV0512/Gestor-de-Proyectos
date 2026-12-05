@@ -279,7 +279,7 @@ Antes de utilizar el sistema en un entorno real:
 
 **Proyecto:** Gestor de Proyectos – TecnoSoluciones S.A.
 
-Completa esta sección con el nombre del autor o los integrantes del equipo, curso y enlaces correspondientes.
+**Desarrollado:** Jesus SV 
 
 ---
 
