@@ -269,7 +269,6 @@ Antes de utilizar el sistema en un entorno real:
 
 ## 🚀 Posibles mejoras
 
-- Añadir capturas reales de cada módulo.
 - Incorporar filtros y búsqueda avanzada de proyectos.
 - Añadir pruebas automatizadas.
 - Mejorar la gestión de permisos por rol.
